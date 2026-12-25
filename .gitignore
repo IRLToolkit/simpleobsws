@@ -2,3 +2,6 @@ build/**
 dist/**
 simpleobsws.egg-info/**
 venv/**
+
+__pycache__/
+*.pyc
