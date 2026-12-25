@@ -3,7 +3,7 @@ logging.basicConfig(level=logging.DEBUG)
 import asyncio
 import simpleobsws
 
-parameters = simpleobsws.IdentificationParameters(ignoreNonFatalRequestChecks = False) # Create an IdentificationParameters object (optional for connecting)
+parameters = simpleobsws.IdentificationParameters() # Create an IdentificationParameters object (optional for connecting)
 
 ws = simpleobsws.WebSocketClient(url = 'ws://localhost:4444', password = 'test', identification_parameters = parameters) # Every possible argument has been passed, but none are required. See lib code for defaults.
 
